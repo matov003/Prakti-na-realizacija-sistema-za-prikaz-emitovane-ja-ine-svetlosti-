@@ -1,0 +1,27 @@
+--cpu Cortex-M3
+"tfttest\startup_stm32f103xb.o"
+"tfttest\st7735.o"
+"tfttest\fonts.o"
+"tfttest\oled_fonts.o"
+"tfttest\ssd1306.o"
+"tfttest\main.o"
+"tfttest\stm32f1xx_it.o"
+"tfttest\stm32f1xx_hal_msp.o"
+"tfttest\stm32f1xx_hal_gpio_ex.o"
+"tfttest\stm32f1xx_hal_i2c.o"
+"tfttest\stm32f1xx_hal.o"
+"tfttest\stm32f1xx_hal_rcc.o"
+"tfttest\stm32f1xx_hal_rcc_ex.o"
+"tfttest\stm32f1xx_hal_gpio.o"
+"tfttest\stm32f1xx_hal_dma.o"
+"tfttest\stm32f1xx_hal_cortex.o"
+"tfttest\stm32f1xx_hal_pwr.o"
+"tfttest\stm32f1xx_hal_flash.o"
+"tfttest\stm32f1xx_hal_flash_ex.o"
+"tfttest\stm32f1xx_hal_exti.o"
+"tfttest\stm32f1xx_hal_spi.o"
+"tfttest\system_stm32f1xx.o"
+--strict --scatter "TFTTEST\TFTTEST.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "TFTTEST.map" -o TFTTEST\TFTTEST.axf
